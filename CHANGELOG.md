@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows Keep
 
 ## [Unreleased]
 
+## [0.1.17] - 2026-11-30
+
+### Changed
+
+- Update `github.com/charmbracelet/x/ansi` to 0.12.0 and `modernc.org/sqlite` to 1.63.0
+
 ## [0.1.16] - 2026-11-23
 
 ### Changed
@@ -179,7 +185,8 @@ Version 0.1.3 was tagged but not published because release validation detected a
 - Production Compose now passes documented runtime and notification settings from the deployment environment
 - GHCR and Dokploy examples now consistently use the `Simplarix/dropwatch` repository and package
 
-[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.16...HEAD
+[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.17...HEAD
+[0.1.17]: https://github.com/Simplarix/dropwatch/compare/v0.1.16...v0.1.17
 [0.1.16]: https://github.com/Simplarix/dropwatch/compare/v0.1.15...v0.1.16
 [0.1.15]: https://github.com/Simplarix/dropwatch/compare/v0.1.14...v0.1.15
 [0.1.14]: https://github.com/Simplarix/dropwatch/compare/v0.1.13...v0.1.14
