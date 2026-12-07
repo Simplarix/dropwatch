@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows Keep
 
 ## [Unreleased]
 
+## [0.1.18] - 2026-12-07
+
+### Changed
+
+- Update Bubble Tea to 1.3.11 and Lip Gloss to 1.1.1
+- Update `github.com/miekg/dns` to 1.1.74 and `modernc.org/sqlite` to 1.64.0
+
 ## [0.1.17] - 2026-11-30
 
 ### Changed
@@ -185,7 +192,8 @@ Version 0.1.3 was tagged but not published because release validation detected a
 - Production Compose now passes documented runtime and notification settings from the deployment environment
 - GHCR and Dokploy examples now consistently use the `Simplarix/dropwatch` repository and package
 
-[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.17...HEAD
+[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.18...HEAD
+[0.1.18]: https://github.com/Simplarix/dropwatch/compare/v0.1.17...v0.1.18
 [0.1.17]: https://github.com/Simplarix/dropwatch/compare/v0.1.16...v0.1.17
 [0.1.16]: https://github.com/Simplarix/dropwatch/compare/v0.1.15...v0.1.16
 [0.1.15]: https://github.com/Simplarix/dropwatch/compare/v0.1.14...v0.1.15
