@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows Keep
 
 ## [Unreleased]
 
+## [0.1.19] - 2026-12-14
+
+### Changed
+
+- Update `golang.org/x/net` to 0.65.0, `golang.org/x/sys` to 0.51.0, and `golang.org/x/text` to 0.45.0
+
+### Security
+
+- Require Go 1.26.12 for local builds, CI, and release binaries, and build production container images with Go 1.27.5 to include the December standard-library security fixes, including [GO-2026-7049](https://pkg.go.dev/vuln/GO-2026-7049) and [GO-2026-7051](https://pkg.go.dev/vuln/GO-2026-7051)
+- Include upstream IDNA processing and HTTP/2 trailer handling fixes in `golang.org/x/net`
+
 ## [0.1.18] - 2026-12-07
 
 ### Changed
@@ -192,7 +203,8 @@ Version 0.1.3 was tagged but not published because release validation detected a
 - Production Compose now passes documented runtime and notification settings from the deployment environment
 - GHCR and Dokploy examples now consistently use the `Simplarix/dropwatch` repository and package
 
-[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.18...HEAD
+[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.19...HEAD
+[0.1.19]: https://github.com/Simplarix/dropwatch/compare/v0.1.18...v0.1.19
 [0.1.18]: https://github.com/Simplarix/dropwatch/compare/v0.1.17...v0.1.18
 [0.1.17]: https://github.com/Simplarix/dropwatch/compare/v0.1.16...v0.1.17
 [0.1.16]: https://github.com/Simplarix/dropwatch/compare/v0.1.15...v0.1.16
