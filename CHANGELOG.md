@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows Keep
 
 ## [Unreleased]
 
+## [0.1.20] - 2026-12-21
+
+### Fixed
+
+- Update `github.com/charmbracelet/x/ansi` to 0.12.1 for an upstream UTF-8 fix in the ANSI string parser
+
+### Changed
+
+- Refresh the pinned Go 1.27.5 Alpine build image digest
+
 ## [0.1.19] - 2026-12-14
 
 ### Changed
@@ -203,7 +213,8 @@ Version 0.1.3 was tagged but not published because release validation detected a
 - Production Compose now passes documented runtime and notification settings from the deployment environment
 - GHCR and Dokploy examples now consistently use the `Simplarix/dropwatch` repository and package
 
-[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.19...HEAD
+[Unreleased]: https://github.com/Simplarix/dropwatch/compare/v0.1.20...HEAD
+[0.1.20]: https://github.com/Simplarix/dropwatch/compare/v0.1.19...v0.1.20
 [0.1.19]: https://github.com/Simplarix/dropwatch/compare/v0.1.18...v0.1.19
 [0.1.18]: https://github.com/Simplarix/dropwatch/compare/v0.1.17...v0.1.18
 [0.1.17]: https://github.com/Simplarix/dropwatch/compare/v0.1.16...v0.1.17

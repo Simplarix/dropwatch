@@ -5,7 +5,7 @@ go 1.26.12
 require (
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/charmbracelet/x/ansi v0.12.0
+	github.com/charmbracelet/x/ansi v0.12.1
 	github.com/miekg/dns v1.1.74
 	github.com/muesli/termenv v0.16.0
 	github.com/spf13/cobra v1.10.2
